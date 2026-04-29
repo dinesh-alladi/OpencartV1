@@ -1,0 +1,174 @@
+11:19:44 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
+
+11:19:48 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest *** 
+11:19:48 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on myAccount link
+11:19:49 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+11:19:49 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+11:19:51 [main] INFO  testCases.TC001_AccountRegistrationTest - Verifying Status Message
+11:19:51 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+12:21:36 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\master.xml
+
+12:21:42 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest *** 
+12:21:42 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on myAccount link
+12:21:43 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+12:21:43 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+12:21:46 [main] INFO  testCases.TC001_AccountRegistrationTest - Verifying Status Message
+12:21:46 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+12:22:15 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\master.xml
+
+12:22:21 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest *** 
+12:22:21 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on myAccount link
+12:22:22 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+12:22:22 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+12:22:23 [main] INFO  testCases.TC001_AccountRegistrationTest - Verifying Status Message
+12:22:24 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+12:25:25 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\crossbrowsertesting.xml
+
+12:25:29 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest *** 
+12:25:29 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on myAccount link
+12:25:30 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+12:25:30 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+12:25:33 [main] INFO  testCases.TC001_AccountRegistrationTest - Verifying Status Message
+12:25:33 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+12:25:38 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest *** 
+12:25:38 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on myAccount link
+12:25:39 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+12:25:39 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+12:25:42 [main] INFO  testCases.TC001_AccountRegistrationTest - Verifying Status Message
+12:25:42 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+12:26:49 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\crossbrowsertesting.xml
+
+12:26:53 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest *** 
+12:26:53 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on myAccount link
+12:26:53 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest *** 
+12:26:53 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked on myAccount link
+12:26:54 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+12:26:54 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+12:26:54 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+12:26:54 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+12:26:57 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Verifying Status Message
+12:26:57 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Verifying Status Message
+12:26:57 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+12:26:57 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+13:17:17 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\master.xml
+
+13:17:21 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest *** 
+13:17:21 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on myAccount link
+13:17:22 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+13:17:22 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+13:17:24 [main] INFO  testCases.TC001_AccountRegistrationTest - Verifying Status Message
+13:17:24 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+15:22:51 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\master.xml
+
+15:22:56 [main] INFO  testCases.TC002_LoginTest - *** verifying TC002_LoginTest ***
+15:24:34 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\master.xml
+
+15:24:37 [main] INFO  testCases.TC002_LoginTest - *** verifying TC002_LoginTest ***
+15:28:17 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\master.xml
+
+15:28:20 [main] INFO  testCases.TC002_LoginTest - *** verifying TC002_LoginTest ***
+15:29:47 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
+
+15:32:37 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
+
+15:32:52 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\master.xml
+
+15:32:55 [main] INFO  testCases.TC002_LoginTest - *** verifying TC002_LoginTest ***
+15:37:52 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\master.xml
+
+15:37:56 [main] INFO  testCases.TC002_LoginTest - *** verifying TC002_LoginTest ***
+15:38:13 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\master.xml
+
+15:38:16 [main] INFO  testCases.TC002_LoginTest - *** verifying TC002_LoginTest ***
+15:43:42 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\master.xml
+
+15:43:46 [main] INFO  testCases.TC002_LoginTest - *** verifying TC002_LoginTest ***
+15:43:47 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginTest ****
+23:53:30 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\master.xml
+
+23:56:15 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\master.xml
+
+00:04:44 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\master.xml
+
+00:04:50 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC003_LoginDDT ***
+00:04:57 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC003_LoginDDT ***
+00:05:00 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC003_LoginDDT ***
+00:05:09 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC003_LoginDDT ***
+00:05:16 [main] INFO  testCases.TC003_LoginDDT - *** Finished TC003_LoginDDT ***
+00:05:16 [main] INFO  testCases.TC003_LoginDDT - *** Starting TC003_LoginDDT ***
+00:05:19 [main] INFO  testCases.TC003_LoginDDT - *** Finished TC003_LoginDDT ***
+10:59:57 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\grouping.xml
+
+11:00:16 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest *** 
+11:00:17 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on myAccount link
+11:00:18 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+11:00:18 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+11:00:30 [main] INFO  testCases.TC001_AccountRegistrationTest - Verifying Status Message
+11:00:30 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+11:00:34 [main] INFO  testCases.TC002_LoginTest - *** verifying TC002_LoginTest ***
+11:00:41 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginTest ****
+12:57:38 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\grouping.xml
+
+12:57:44 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest *** 
+12:57:44 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on myAccount link
+12:57:45 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+12:57:45 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+12:57:46 [main] INFO  testCases.TC001_AccountRegistrationTest - Verifying Status Message
+12:57:48 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+12:57:51 [main] INFO  testCases.TC002_LoginTest - *** verifying TC002_LoginTest ***
+12:57:54 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginTest ****
+12:59:19 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\grouping.xml
+
+12:59:22 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest *** 
+12:59:22 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on myAccount link
+12:59:23 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+12:59:23 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+12:59:25 [main] INFO  testCases.TC001_AccountRegistrationTest - Verifying Status Message
+12:59:25 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+12:59:28 [main] INFO  testCases.TC002_LoginTest - *** verifying TC002_LoginTest ***
+13:08:51 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dines\IdeaProjects\OpencartV1\master.xml
+
+13:08:54 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest *** 
+13:08:54 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on myAccount link
+13:08:55 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+13:08:55 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+13:08:56 [main] INFO  testCases.TC001_AccountRegistrationTest - Verifying Status Message
+13:08:58 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+13:09:01 [main] INFO  testCases.TC002_LoginTest - *** verifying TC002_LoginTest ***
+18:53:11 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest *** 
+18:53:11 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on myAccount link
+18:53:13 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+18:53:13 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+18:53:15 [main] INFO  testCases.TC001_AccountRegistrationTest - Verifying Status Message
+18:53:15 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+18:53:19 [main] INFO  testCases.TC002_LoginTest - *** verifying TC002_LoginTest ***
+19:01:00 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest *** 
+19:01:00 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on myAccount link
+19:01:02 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+19:01:02 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details
+19:01:06 [main] INFO  testCases.TC001_AccountRegistrationTest - Verifying Status Message
+19:01:06 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+19:01:09 [main] INFO  testCases.TC002_LoginTest - *** verifying TC002_LoginTest ***
+19:01:13 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginTest ****
